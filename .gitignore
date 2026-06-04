@@ -28,3 +28,9 @@ Thumbs.db
 # Deploy config (internal)
 .static-site-deploy.json
 appwrite-cf.config.json
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
